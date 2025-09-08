@@ -1,327 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flutter Developer Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="portfolio">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>portfolio</title>
+  <link rel="manifest" href="manifest.json">
 </head>
-
-<body
-    class="flex flex-col items-center justify-center min-h-screen bg-gradient-to-b from-gray-900 to-gray-800 text-white">
-
-    <!-- Navbar -->
-    <nav class="fixed top-5 w-auto px-6 py-3 glass flex space-x-6 text-lg font-medium z-50">
-        <a href="#about" class="hover:text-cyan-300 transition-colors">About</a>
-        <a href="#projects" class="hover:text-cyan-300 transition-colors">Projects</a>
-        <a href="#skills" class="hover:text-cyan-300 transition-colors">Skills</a>
-        <a href="#contact" class="hover:text-cyan-300 transition-colors">Contact</a>
-    </nav>
-
-    <!-- About Section -->
-    <section id="about"
-        class="min-h-screen w-full flex items-center justify-center px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-        <div class="glass p-6 sm:p-8 lg:p-10 w-full max-w-4xl mx-4">
-            <div class="flex flex-col md:flex-row items-center gap-6 md:gap-8 lg:gap-10">
-                <!-- Profile Image -->
-                <div
-                    class="w-32 h-32 sm:w-36 sm:h-36 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-cyan-400/30 animate-fade-in shrink-0">
-                    <img src="assets/profile.jpg" alt="Syed Jari Abbas"
-                        class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
-                </div>
-                <div class="flex-1 text-center md:text-left">
-                    <!-- Name -->
-                    <h1
-                        class="text-3xl xs:text-4xl sm:text-[2.5rem] md:text-5xl font-bold mb-2 gradient-text animate-pop-down leading-tight">
-                        Hi, I'm Syed Jari Abbas
-                    </h1>
-                    <!-- Title -->
-                    <h2
-                        class="text-xl sm:text-2xl md:text-[1.75rem] font-semibold mb-4 text-cyan-300 animate-pop-down animation-delay-100">
-                        Flutter Developer
-                    </h2>
-                    <!-- Description -->
-                    <div class="typewriter-container mb-6 text-base sm:text-lg text-gray-300 md:max-w-[90%]">
-                        <!-- JavaScript will populate this -->
-                    </div>
-                    <!-- Buttons -->
-                    <div
-                        class="flex flex-col xs:flex-row gap-3 sm:gap-4 justify-center md:justify-start animate-pop-up animation-delay-300">
-                        <a href="#contact"
-                            class="px-5 py-2.5 sm:px-6 sm:py-3 bg-cyan-500 hover:bg-cyan-600 rounded-full font-medium transition-colors text-sm sm:text-base md:bg-gradient-to-r md:from-cyan-500 md:to-blue-500 md:hover:from-cyan-600 md:hover:to-blue-600 md:hover:shadow-lg md:hover:shadow-cyan-500/30 md:hover:-translate-y-0.5">
-                            Hire Me <i
-                                class="fas fa-arrow-right ml-1 md:opacity-0 md:group-hover:opacity-100 md:transition-opacity"></i>
-                        </a>
-                        <a href="https://drive.google.com/file/d/1nmHLUCMI-2tnkyRy2RLCDPqAiAGjTqCi/view?usp=drive_link"
-                            class="px-5 py-2.5 sm:px-6 sm:py-3 border border-cyan-400 hover:bg-cyan-400/10 rounded-full font-medium transition-colors text-sm sm:text-base md:border-2 md:hover:border-cyan-300 md:hover:text-cyan-300 md:hover:shadow md:hover:shadow-cyan-400/20">
-                            <i class="fas fa-download mr-1"></i> Download CV
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="min-h-screen w-full flex justify-center items-center px-4 sm:px-8 py-16">
-        <div class="max-w-4xl w-full">
-            <h1 class="text-4xl font-bold text-center mb-12 gradient-text">My Skills</h1>
-            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
-                <!-- Flutter -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <img src="https://cdn.worldvectorlogo.com/logos/flutter-logo.svg" alt="Flutter"
-                        class="h-16 tech-icon">
-                    <h3 class="mt-4 font-semibold text-cyan-300">Flutter</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 95%"></div>
-                    </div>
-                </div>
-                <!-- Dart -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <img src="https://cdn.worldvectorlogo.com/logos/dart.svg" alt="Dart" class="h-16 tech-icon">
-                    <h3 class="mt-4 font-semibold text-cyan-300">Dart</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 90%"></div>
-                    </div>
-                </div>
-                <!-- SQL -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <div class="h-16 w-16 flex items-center justify-center text-4xl text-cyan-300">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3 class="mt-4 font-semibold text-cyan-300">SQL</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 85%"></div>
-                    </div>
-                </div>
-                <!-- Python -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <img src="https://cdn.worldvectorlogo.com/logos/python-5.svg" alt="Python" class="h-16 tech-icon">
-                    <h3 class="mt-4 font-semibold text-cyan-300">Python</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 80%"></div>
-                    </div>
-                </div>
-                <!-- Java -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <img src="https://cdn.worldvectorlogo.com/logos/java-4.svg" alt="Java" class="h-16 tech-icon">
-                    <h3 class="mt-4 font-semibold text-cyan-300">Java</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 75%"></div>
-                    </div>
-                </div>
-                <!-- Firebase -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <img src="https://cdn.worldvectorlogo.com/logos/firebase.svg" alt="Firebase" class="h-16 tech-icon">
-                    <h3 class="mt-4 font-semibold text-cyan-300">Firebase</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 85%"></div>
-                    </div>
-                </div>
-                <!-- Supabase -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <img src="https://raw.githubusercontent.com/supabase/supabase/master/packages/common/assets/images/supabase-logo-icon.svg"
-                        alt="Supabase" class="h-16 tech-icon">
-                    <h3 class="mt-4 font-semibold text-cyan-300">Supabase</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 80%"></div>
-                    </div>
-                </div>
-
-                <!-- State Management -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <div class="h-16 w-16 flex items-center justify-center text-4xl text-cyan-300">
-                        <i class="fas fa-sitemap"></i>
-                    </div>
-                    <h3 class="mt-4 font-semibold text-cyan-300">State Mgmt</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 90%"></div>
-                    </div>
-                </div>
-                <!-- UI/UX -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <div class="h-16 w-16 flex items-center justify-center text-4xl text-cyan-300">
-                        <i class="fas fa-paint-brush"></i>
-                    </div>
-                    <h3 class="mt-4 font-semibold text-cyan-300">UI/UX</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 88%"></div>
-                    </div>
-                </div>
-                <!-- REST API -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <div class="h-16 w-16 flex items-center justify-center text-4xl text-cyan-300">
-                        <i class="fas fa-server"></i>
-                    </div>
-                    <h3 class="mt-4 font-semibold text-cyan-300">REST API</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 87%"></div>
-                    </div>
-                </div>
-                <!-- Tailwind CSS -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <img src="https://raw.githubusercontent.com/tailwindlabs/tailwindcss/master/.github/logo-light.svg"
-                        alt="Tailwind CSS" class="h-16 tech-icon">
-                    <h3 class="mt-4 font-semibold text-cyan-300">Tailwind CSS</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 85%"></div>
-                    </div>
-                </div>
-
-                <!-- Programming (Generic) -->
-                <div class="glass p-6 rounded-2xl flex flex-col items-center hover-scale">
-                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Programming"
-                        class="h-16 tech-icon">
-                    <h3 class="mt-4 font-semibold text-cyan-300">Programming</h3>
-                    <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
-                        <div class="bg-cyan-400 h-2 rounded-full" style="width: 90%"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects"
-        class="relative py-20 px-4 sm:px-8 overflow-hidden bg-gradient-to-b from-gray-900 to-gray-800">
-        <!-- Animated background elements -->
-        <div class="absolute inset-0 overflow-hidden pointer-events-none">
-            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-cyan-500/10 rounded-full blur-3xl animate-float"></div>
-            <div
-                class="absolute bottom-1/3 right-1/3 w-80 h-80 bg-purple-500/10 rounded-full blur-3xl animate-float-delay">
-            </div>
-        </div>
-        <div class="max-w-7xl mx-auto relative z-10">
-            <!-- Section Header -->
-            <div class="text-center mb-16">
-                <h1
-                    class="text-4xl sm:text-5xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-purple-500">
-                    My Projects
-                </h1>
-                <div class="h-1 w-20 mx-auto bg-gradient-to-r from-cyan-400 to-purple-500 rounded-full"></div>
-            </div>
-            <!-- Projects Container -->
-            <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Projects will be inserted here by projects.js -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact"
-        class="min-h-screen w-full flex justify-center items-center px-4 sm:px-8 py-16 bg-gradient-to-b from-gray-900 to-gray-800">
-        <div class="glass p-8 sm:p-12 max-w-4xl w-full hover-scale transition-transform duration-300">
-            <h1 class="text-4xl font-bold text-center mb-12 gradient-text">Get In Touch</h1>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Contact Info -->
-                <div class="space-y-6">
-                    <h2 class="text-2xl font-semibold mb-6 text-cyan-300">Contact Me</h2>
-                    <div class="space-y-4">
-                        <div class="flex items-center gap-4 group">
-                            <div
-                                class="w-12 h-12 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-300 group-hover:bg-cyan-400/20 transition-colors">
-                                <i class="fas fa-envelope text-lg"></i>
-                            </div>
-                            <div>
-                                <p class="text-gray-400 text-sm">Email</p>
-                                <a href="mailto:syedjariabbas1@gmail.com"
-                                    class="text-gray-200 hover:text-cyan-300 transition-colors">
-                                    syedjariabbas1@gmail.com
-                                </a>
-                            </div>
-                        </div>
-                        <div class="flex items-center gap-4 group">
-                            <div
-                                class="w-12 h-12 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-300 group-hover:bg-cyan-400/20 transition-colors">
-                                <i class="fas fa-phone text-lg"></i>
-                            </div>
-                            <div>
-                                <p class="text-gray-400 text-sm">Phone/WhatsApp</p>
-                                <a href="tel:+923127947139" class="text-gray-200 hover:text-cyan-300 transition-colors">
-                                    +92 312 7947139
-                                </a>
-                            </div>
-                        </div>
-                        <div class="flex items-center gap-4 group">
-                            <div
-                                class="w-12 h-12 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-300 group-hover:bg-cyan-400/20 transition-colors">
-                                <i class="fab fa-linkedin-in text-lg"></i>
-                            </div>
-                            <div>
-                                <p class="text-gray-400 text-sm">LinkedIn</p>
-                                <a href="https://www.linkedin.com/in/syed-jari-abbas-5832a4304" target="_blank"
-                                    class="text-gray-200 hover:text-cyan-300 transition-colors">
-                                    Syed Jari Abbas
-                                </a>
-                            </div>
-                        </div>
-                        <div class="flex items-center gap-4 group">
-                            <div
-                                class="w-12 h-12 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-300 group-hover:bg-cyan-400/20 transition-colors">
-                                <i class="fab fa-instagram text-lg"></i>
-                            </div>
-                            <div>
-                                <p class="text-gray-400 text-sm">Instagram</p>
-                                <a href="https://www.instagram.com/syed_jari_25/" target="_blank"
-                                    class="text-gray-200 hover:text-cyan-300 transition-colors">
-                                    @syed_jari_25
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Contact Form -->
-                <div>
-                    <form id="contactForm" class="space-y-4">
-                        <div>
-                            <label for="name" class="block text-sm font-medium text-gray-300 mb-1">Name</label>
-                            <input type="text" id="name" name="name" required
-                                class="w-full bg-gray-700/50 border border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent transition-all">
-                        </div>
-                        <div>
-                            <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Email</label>
-                            <input type="email" id="email" name="email" required
-                                class="w-full bg-gray-700/50 border border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent transition-all">
-                        </div>
-                        <div>
-                            <label for="message" class="block text-sm font-medium text-gray-300 mb-1">Message</label>
-                            <textarea id="message" name="message" rows="4" required
-                                class="w-full bg-gray-700/50 border border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:border-transparent transition-all"></textarea>
-                        </div>
-                        <button type="submit"
-                            class="w-full bg-cyan-500 hover:bg-cyan-600 text-white font-medium py-3 px-4 rounded-lg transition-all hover:shadow-lg hover:shadow-cyan-500/20 flex items-center justify-center gap-2">
-                            <i class="fas fa-paper-plane"></i> Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="w-full py-6 text-center text-gray-400 text-sm bg-gray-900/50">
-        <p>© 2023 Syed Jari Abbas. All rights reserved.</p>
-        <div class="flex justify-center gap-4 mt-4">
-            <a href="https://www.linkedin.com/in/syed-jari-abbas-5832a4304" target="_blank"
-                class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-700 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="https://www.instagram.com/syed_jari_25/" target="_blank"
-                class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-700 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all">
-                <i class="fab fa-instagram"></i>
-            </a>
-            <a href="mailto:syedjariabbas1@gmail.com"
-                class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-700 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all">
-                <i class="fas fa-envelope"></i>
-            </a>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="scripts.js"></script>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
 </body>
-
 </html>
