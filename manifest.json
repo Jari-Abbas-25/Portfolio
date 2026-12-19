@@ -1,11 +1,11 @@
 {
-    "name": "portfolio",
-    "short_name": "portfolio",
+    "name": "S.M. Jari Abbas Rizvi — Portfolio",
+    "short_name": "Jari Abbas",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0B0F19",
+    "theme_color": "#F0B429",
+    "description": "Software Engineering Student | Python & Flutter Full-Stack Developer portfolio featuring MovieMania, VELOURA, Mini Social Media Platform, LocalToolbox, and more.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
